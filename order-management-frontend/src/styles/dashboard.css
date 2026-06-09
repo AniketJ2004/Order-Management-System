@@ -1,0 +1,113 @@
+body
+{
+    background: linear-gradient(
+        135deg,
+        #0f172a,
+        #1e293b,
+        #334155
+    );
+    min-height: 100vh;
+}
+
+.card
+{
+    border: none !important;
+    border-radius: 20px !important;
+    transition: all 0.3s ease;
+    overflow: hidden;
+}
+
+.card:hover
+{
+    transform: translateY(-8px);
+}
+
+.card-body
+{
+    padding: 30px;
+}
+
+.btn
+{
+    border-radius: 12px !important;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn:hover
+{
+    transform: scale(1.03);
+}
+
+.sidebar
+{
+    background: rgba(
+        255,
+        255,
+        255,
+        0.08
+    );
+
+    backdrop-filter: blur(10px);
+
+    min-height: 100vh;
+}
+
+.dashboard-title
+{
+    color: white;
+    font-weight: bold;
+}
+
+.dashboard-subtitle
+{
+    color: #cbd5e1;
+}
+
+.users-card
+{
+    background: linear-gradient(
+        135deg,
+        #2563eb,
+        #1d4ed8
+    );
+    color: white;
+}
+
+.products-card
+{
+    background: linear-gradient(
+        135deg,
+        #16a34a,
+        #15803d
+    );
+    color: white;
+}
+
+.orders-card
+{
+    background: linear-gradient(
+        135deg,
+        #f59e0b,
+        #d97706
+    );
+    color: white;
+}
+
+.quick-action-btn
+{
+    padding: 15px;
+    font-size: 16px;
+}
+
+.stat-number
+{
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.stat-text
+{
+    font-size: 18px;
+    margin-top: 10px;
+}
